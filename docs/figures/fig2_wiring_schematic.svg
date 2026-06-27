@@ -1,0 +1,127 @@
+<svg width="680" height="370" viewBox="0 0 680 370" xmlns="http://www.w3.org/2000/svg" font-family="'Times New Roman', Times, serif">
+  <title>Fig. 2 – Connection schematic</title>
+  <defs>
+    <marker id="arr" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#000"/>
+    </marker>
+  </defs>
+
+  <!-- ═══ ESP32 (centre) ═══ -->
+  <rect x="238" y="80" width="200" height="210" fill="#f8f8f8" stroke="#000" stroke-width="2"/>
+  <text x="338" y="103" text-anchor="middle" font-size="13" font-weight="bold">ESP32</text>
+  <text x="338" y="120" text-anchor="middle" font-size="10">DevKit V1</text>
+  <!-- left-side pin labels -->
+  <text x="248" y="152" font-size="9.5">GPIO21 (SDA)</text>
+  <text x="248" y="170" font-size="9.5">GPIO22 (SCL)</text>
+  <text x="248" y="200" font-size="9.5">GPIO34 (ADC1)</text>
+  <text x="248" y="230" font-size="9.5">GPIO23</text>
+  <text x="248" y="260" font-size="9.5">3.3 V</text>
+  <text x="248" y="278" font-size="9.5">GND</text>
+  <!-- pin tick marks on left edge -->
+  <line x1="238" y1="148" x2="228" y2="148" stroke="#000" stroke-width="1.2"/>
+  <line x1="238" y1="166" x2="228" y2="166" stroke="#000" stroke-width="1.2"/>
+  <line x1="238" y1="196" x2="228" y2="196" stroke="#000" stroke-width="1.2"/>
+  <line x1="238" y1="226" x2="228" y2="226" stroke="#000" stroke-width="1.2"/>
+  <line x1="238" y1="256" x2="228" y2="256" stroke="#000" stroke-width="1.2"/>
+  <line x1="238" y1="274" x2="228" y2="274" stroke="#000" stroke-width="1.2"/>
+  <!-- right-side I2C bus note -->
+  <text x="430" y="148" font-size="9.5">GPIO21 (SDA)</text>
+  <text x="430" y="168" font-size="9.5">GPIO22 (SCL)</text>
+  <!-- pin tick marks on right edge -->
+  <line x1="438" y1="144" x2="448" y2="144" stroke="#000" stroke-width="1.2"/>
+  <line x1="438" y1="164" x2="448" y2="164" stroke="#000" stroke-width="1.2"/>
+
+  <!-- I2C bus note inside -->
+  <text x="338" y="145" text-anchor="middle" font-size="9" font-style="italic">← I2C bus shared →</text>
+
+  <!-- ═══ ADXL345 (top-left) ═══ -->
+  <rect x="20" y="58" width="130" height="90" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="85" y="78" text-anchor="middle" font-size="11" font-weight="bold">ADXL345</text>
+  <text x="85" y="93" text-anchor="middle" font-size="10">Accelerometer</text>
+  <!-- pin labels -->
+  <text x="30" y="112" font-size="9.5">SDA</text>
+  <text x="30" y="126" font-size="9.5">SCL</text>
+  <text x="30" y="140" font-size="9.5">VCC / GND</text>
+  <!-- pin ticks -->
+  <line x1="150" y1="108" x2="160" y2="108" stroke="#000" stroke-width="1.2"/>
+  <line x1="150" y1="122" x2="160" y2="122" stroke="#000" stroke-width="1.2"/>
+
+  <!-- SSD1306 (top-right) -->
+  <rect x="530" y="58" width="130" height="90" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="595" y="78" text-anchor="middle" font-size="11" font-weight="bold">SSD1306 OLED</text>
+  <text x="595" y="93" text-anchor="middle" font-size="10">0.96-inch display</text>
+  <text x="538" y="112" font-size="9.5">SDA</text>
+  <text x="538" y="126" font-size="9.5">SCL</text>
+  <text x="538" y="140" font-size="9.5">VCC / GND</text>
+  <!-- pin ticks -->
+  <line x1="530" y1="108" x2="520" y2="108" stroke="#000" stroke-width="1.2"/>
+  <line x1="530" y1="122" x2="520" y2="122" stroke="#000" stroke-width="1.2"/>
+
+  <!-- MAX4466 (bottom-left) -->
+  <rect x="20" y="220" width="130" height="75" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="85" y="242" text-anchor="middle" font-size="11" font-weight="bold">MAX4466</text>
+  <text x="85" y="257" text-anchor="middle" font-size="10">Microphone Amp.</text>
+  <text x="30" y="278" font-size="9.5">OUT</text>
+  <text x="30" y="292" font-size="9.5">VCC / GND</text>
+  <line x1="150" y1="274" x2="160" y2="274" stroke="#000" stroke-width="1.2"/>
+
+  <!-- 4-Ch Relay (bottom-right) -->
+  <rect x="530" y="220" width="130" height="75" fill="none" stroke="#000" stroke-width="1.4"/>
+  <text x="595" y="242" text-anchor="middle" font-size="11" font-weight="bold">4-Ch Relay</text>
+  <text x="595" y="257" text-anchor="middle" font-size="10">Module</text>
+  <text x="538" y="278" font-size="9.5">IN1</text>
+  <text x="538" y="292" font-size="9.5">VCC / GND</text>
+  <line x1="530" y1="274" x2="520" y2="274" stroke="#000" stroke-width="1.2"/>
+
+  <!-- ═══ WIRES ═══ -->
+
+  <!-- ADXL345 SDA → vertical bus → ESP32 GPIO21 -->
+  <!-- horizontal from ADXL345 right side -->
+  <line x1="160" y1="108" x2="195" y2="108" stroke="#000" stroke-width="1.2"/>
+  <!-- vertical bus line down -->
+  <line x1="195" y1="108" x2="195" y2="148" stroke="#000" stroke-width="1.2"/>
+  <!-- horizontal into ESP32 -->
+  <line x1="195" y1="148" x2="228" y2="148" stroke="#000" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- ADXL345 SCL → ESP32 GPIO22 -->
+  <line x1="160" y1="122" x2="200" y2="122" stroke="#000" stroke-width="1.2"/>
+  <line x1="200" y1="122" x2="200" y2="166" stroke="#000" stroke-width="1.2"/>
+  <line x1="200" y1="166" x2="228" y2="166" stroke="#000" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- I2C bus label on left bus -->
+  <text x="175" y="136" text-anchor="middle" font-size="9" font-style="italic">I2C</text>
+
+  <!-- SSD1306 SDA → bus right side → ESP32 GPIO21 (right) -->
+  <line x1="520" y1="108" x2="485" y2="108" stroke="#000" stroke-width="1.2"/>
+  <line x1="485" y1="108" x2="485" y2="144" stroke="#000" stroke-width="1.2"/>
+  <line x1="485" y1="144" x2="448" y2="144" stroke="#000" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- SSD1306 SCL → ESP32 GPIO22 right -->
+  <line x1="520" y1="122" x2="490" y2="122" stroke="#000" stroke-width="1.2"/>
+  <line x1="490" y1="122" x2="490" y2="164" stroke="#000" stroke-width="1.2"/>
+  <line x1="490" y1="164" x2="448" y2="164" stroke="#000" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- I2C bus label on right bus -->
+  <text x="502" y="136" text-anchor="middle" font-size="9" font-style="italic">I2C</text>
+
+  <!-- MAX4466 OUT → ESP32 GPIO34 -->
+  <line x1="160" y1="274" x2="205" y2="274" stroke="#000" stroke-width="1.2"/>
+  <line x1="205" y1="274" x2="205" y2="196" stroke="#000" stroke-width="1.2"/>
+  <line x1="205" y1="196" x2="228" y2="196" stroke="#000" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="186" y="240" text-anchor="middle" font-size="9" font-style="italic">analog</text>
+
+  <!-- Relay IN1 ← ESP32 GPIO23 -->
+  <line x1="520" y1="274" x2="480" y2="274" stroke="#000" stroke-width="1.2"/>
+  <line x1="480" y1="274" x2="480" y2="226" stroke="#000" stroke-width="1.2"/>
+  <line x1="480" y1="226" x2="448" y2="226" stroke="#000" stroke-width="1.2"/>
+  <!-- arrow from ESP32 side going right -->
+  <line x1="438" y1="226" x2="479" y2="226" stroke="#000" stroke-width="1.2" marker-end="url(#arr)"/>
+  <!-- Note: correcting direction -->
+
+  <!-- power / GND note -->
+  <text x="338" y="330" text-anchor="middle" font-size="9.5" font-style="italic">All modules share 3.3 V and GND from ESP32 (omitted for clarity)</text>
+
+  <!-- caption -->
+  <text x="340" y="358" text-anchor="middle" font-size="9.5">Fig. 2.  Connection schematic.  ADXL345 and SSD1306 share the I2C bus (GPIO21/22);</text>
+  <text x="340" y="370" text-anchor="middle" font-size="9.5">MAX4466 on ADC1 (GPIO34); relay on GPIO23.</text>
+</svg>

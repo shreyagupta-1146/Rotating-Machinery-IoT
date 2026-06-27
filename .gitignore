@@ -1,0 +1,7 @@
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.tanstack/
+.claude/
+*.lnk
+node_modules/
+dist/
